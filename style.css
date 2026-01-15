@@ -1,0 +1,32 @@
+ 
+ .backing{
+   
+   text-align: center;
+ }
+ .backitem{
+   width: 32%;
+   display: inline-block;
+  
+ }
+  img{
+   width: 100%;
+ }
+
+ .whoweare,.location{
+   text-align: center;
+ }
+ .content{
+   display: inline-block;
+   width: 49%;
+   height: 200;
+ }
+ .images{
+   display: inline-block;
+   width: 40%;
+   height: 200;
+ }
+ .images img{
+   width:100%;
+   height: 300;
+ }
+ 
